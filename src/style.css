@@ -1,0 +1,10 @@
+/* Leaflet CSS - must be imported first */
+@import 'leaflet/dist/leaflet.css';
+
+/* Tailwind CSS v4 - using new import syntax */
+@import "tailwindcss";
+
+/* Fix for default Leaflet marker icons */
+.leaflet-container {
+  font-family: inherit;
+}
