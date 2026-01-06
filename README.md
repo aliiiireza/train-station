@@ -2,6 +2,10 @@
 
 A modern React application that visualizes train stations in Germany on an interactive Leaflet map. Built for the PANTOhealth frontend assignment.
 
+## 🌐 Live Demo
+
+Check out the live application: **[https://train-station-swart.vercel.app/](https://train-station-swart.vercel.app/)**
+
 ## Features
 
 - 🗺️ **Interactive Map**: View all train stations on a Leaflet map centered on Germany
